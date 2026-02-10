@@ -125,6 +125,7 @@ MIT License - feel free to use this project for personal or commercial purposes.
 
 ---
 
-**Made with 💜 by [Your Name]**
+**Made with 💜 by Varsha A**
 
 *Style is a way to say who you are without speaking. - Rachel Zoe*
+
