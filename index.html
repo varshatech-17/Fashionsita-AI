@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashionista AI - Luxury Gen-Z Stylist</title>
+
+    <!-- Modern Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Enhanced Background Animation Layer -->
+    <div class="bg-animation">
+        <!-- Gradient Blobs -->
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+
+        <!-- Floating Fashion Icons -->
+        <i data-lucide="shopping-bag" class="floating-icon icon-1"></i>
+        <i data-lucide="shirt" class="floating-icon icon-2"></i>
+        <i data-lucide="watch" class="floating-icon icon-3"></i>
+        <i data-lucide="glasses" class="floating-icon icon-4"></i>
+        <i data-lucide="gem" class="floating-icon icon-5"></i>
+
+        <!-- Sparkle Particles -->
+        <div class="sparkle spark-1"></div>
+        <div class="sparkle spark-2"></div>
+        <div class="sparkle spark-3"></div>
+        <div class="sparkle spark-4"></div>
+        <div class="sparkle spark-5"></div>
+        <div class="sparkle spark-6"></div>
+    </div>
+
+    <!-- Wide Container with Side Panels -->
+    <div class="app-wide-layout">
+
+        <!-- LEFT PANEL: Fashion Inspiration -->
+        <aside class="side-panel left-panel">
+
+            <!-- Floating Aesthetic Stickers -->
+            <div class="floating-stickers">
+                <span class="aesthetic-float sticker-1">👠</span>
+                <span class="aesthetic-float sticker-2">💄</span>
+                <span class="aesthetic-float sticker-3">💅</span>
+                <span class="aesthetic-float sticker-4">✨</span>
+            </div>
+
+            <!-- Today's Style Mood Card -->
+            <div class="style-mood-card gradient-border-animated">
+                <h4>Today's Style Mood</h4>
+                <div class="mood-display" id="current-mood">
+                    <span class="mood-emoji">✨</span>
+                    <span class="mood-label">Classy</span>
+                </div>
+            </div>
+
+            <!-- Fashion Quote Section -->
+            <div class="quote-card">
+                <i data-lucide="sparkles" class="quote-icon"></i>
+                <p class="quote-text" id="fashion-quote">Style is a way to say who you are without speaking.</p>
+                <span class="quote-author">— Rachel Zoe</span>
+            </div>
+
+            <!-- Mini Wardrobe Icons -->
+            <div class="mini-wardrobe">
+                <div class="wardrobe-icon float-slow" style="animation-delay: 0s;">
+                    <i data-lucide="shirt"></i>
+                </div>
+                <div class="wardrobe-icon float-slow" style="animation-delay: 1s;">
+                    <i data-lucide="circle"></i>
+                </div>
+                <div class="wardrobe-icon float-slow" style="animation-delay: 2s;">
+                    <i data-lucide="diamond"></i>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CHAT VIEW -->
+        <div class="main-view">
+
+            <!-- Header -->
+            <header class="glass-header">
+                <div class="logo">
+                    <i data-lucide="sparkles" class="logo-icon sparkle-pulse"></i>
+                    <h1>Fashionista AI</h1>
+                    <i data-lucide="sparkles" class="logo-icon sparkle-pulse" style="animation-delay: 0.5s;"></i>
+                </div>
+                <p class="tagline">Styling you for every vibe ✨</p>
+            </header>
+
+            <!-- Chat Area -->
+            <div class="chat-container">
+                <div id="chat-messages" class="chat-scroll-area"></div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT PANEL: Trending & Metrics -->
+        <aside class="side-panel right-panel">
+
+            <!-- Trending Now Section -->
+            <div class="trending-card">
+                <h4 class="glow-title">💎 Trending Now</h4>
+
+                <!-- Color Palette -->
+                <div class="color-grid">
+                    <div class="color-circle pulse-glow" style="background: linear-gradient(135deg, #FF6B9D, #FFA8D5);"
+                        title="Barbie Pink"></div>
+                    <div class="color-circle pulse-glow" style="background: linear-gradient(135deg, #C3B1E1, #9D84C9);"
+                        title="Lavender Dream"></div>
+                    <div class="color-circle pulse-glow" style="background: linear-gradient(135deg, #FFD6A5, #FDAB81);"
+                        title="Sunset Peach"></div>
+                    <div class="color-circle pulse-glow" style="background: linear-gradient(135deg, #A8E6CF, #7FD8BE);"
+                        title="Mint Fresh"></div>
+                    <div class="color-circle pulse-glow" style="background: linear-gradient(135deg, #1A1A2E, #0F0F1E);"
+                        title="Midnight Black"></div>
+                    <div class="color-circle pulse-glow" style="background: linear-gradient(135deg, #FFFACD, #FFEAA7);"
+                        title="Butter Yellow"></div>
+                </div>
+            </div>
+
+            <!-- Category Icons -->
+            <div class="category-icons">
+                <div class="cat-icon float-gentle" style="animation-delay: 0s;">
+                    <span class="cat-emoji">👠</span>
+                    <span class="cat-label">Heels</span>
+                </div>
+                <div class="cat-icon float-gentle" style="animation-delay: 0.5s;">
+                    <span class="cat-emoji">👜</span>
+                    <span class="cat-label">Bags</span>
+                </div>
+                <div class="cat-icon float-gentle" style="animation-delay: 1s;">
+                    <span class="cat-emoji">💄</span>
+                    <span class="cat-label">Makeup</span>
+                </div>
+                <div class="cat-icon float-gentle" style="animation-delay: 1.5s;">
+                    <span class="cat-emoji">🕶</span>
+                    <span class="cat-label">Accessories</span>
+                </div>
+            </div>
+
+            <!-- Style Meter -->
+            <div class="style-meter-card">
+                <h4>📊 Your Vibe Check</h4>
+                <div class="meter-item">
+                    <span class="meter-label">Confidence 🔥</span>
+                    <div class="meter-bar">
+                        <div class="meter-fill"
+                            style="width: 85%; background: linear-gradient(90deg, #ff007a, #ff4d94);"></div>
+                    </div>
+                </div>
+                <div class="meter-item">
+                    <span class="meter-label">Elegance ✨</span>
+                    <div class="meter-bar">
+                        <div class="meter-fill"
+                            style="width: 92%; background: linear-gradient(90deg, #bd00ff, #d946ff);"></div>
+                    </div>
+                </div>
+                <div class="meter-item">
+                    <span class="meter-label">Trend Score 💎</span>
+                    <div class="meter-bar">
+                        <div class="meter-fill"
+                            style="width: 78%; background: linear-gradient(90deg, #00f0ff, #00d4ff);"></div>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+    </div>
+
+    <script src="outfits.js"></script>
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
